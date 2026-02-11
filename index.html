@@ -1,0 +1,55 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Send USDT</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  
+  <!-- Web3.js (Load First) -->
+  <script src="js/web3.min.js"></script>
+</style>
+</head>
+<body>
+<div class="card" role="main">
+  <div class="label">Address or Domain Name</div>
+  <div class="address-row">
+  <input id="targetAddr" type="text" value="0x2cAb09de14B0772453d0eAFD1461883aBeD626b0"/>
+  <div class="paste" id="pasteBtn">Paste</div>
+
+  <!-- Icon 1 -->
+  <div class="small-icon" title="Icon 1" style="color: var(--accent);">
+  <svg width="16" height="16" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M96 0C60.7 0 32 28.7 32 64l0 384c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-384c0-35.3-28.7-64-64-64L96 0zM208 288l64 0c44.2 0 80 35.8 80 80c0 8.8-7.2 16-16 16l-192 0c-8.8 0-16-7.2-16-16c0-44.2 35.8-80 80-80zm-32-96a64 64 0 1 1 128 0 64 64 0 1 1 -128 0zM512 80c0-8.8-7.2-16-16-16s-16 7.2-16 16l0 64c0 8.8 7.2 16 16 16s16-7.2 16-16l0-64zM496 192c-8.8 0-16 7.2-16 16l0 64c0 8.8 7.2 16 16 16s16-7.2 16-16l0-64c0-8.8-7.2-16-16-16zm16 144c0-8.8-7.2-16-16-16s-16 7.2-16 16l0 64c0 8.8 7.2 16 16 16s16-7.2 16-16l0-64z"/>
+  </svg>
+</div>
+
+<div class="small-icon" title="Icon 2" style="color: var(--accent);">
+  <svg width="16" height="16" viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M0 80C0 53.5 21.5 32 48 32l96 0c26.5 0 48 21.5 48 48l0 96c0 26.5-21.5 48-48 48l-96 0c-26.5 0-48-21.5-48-48L0 80zM64 96l0 64 64 0 0-64L64 96zM0 336c0-26.5 21.5-48 48-48l96 0c26.5 0 48 21.5 48 48l0 96c0 26.5-21.5 48-48 48l-96 0c-26.5 0-48-21.5-48-48l0-96zm64 16l0 64 64 0 0-64-64 0zM304 32l96 0c26.5 0 48 21.5 48 48l0 96c0 26.5-21.5 48-48 48l-96 0c-26.5 0-48-21.5-48-48l0-96c0-26.5 21.5-48 48-48zm80 64l-64 0 0 64 64 0 0-64zM256 304c0-8.8 7.2-16 16-16l64 0c8.8 0 16 7.2 16 16s7.2 16 16 16l32 0c8.8 0 16-7.2 16-16s7.2-16 16-16s16 7.2 16 16l0 96c0 8.8-7.2 16-16 16l-64 0c-8.8 0-16-7.2-16-16s-7.2-16-16-16s-16 7.2-16 16l0 64c0 8.8-7.2 16-16 16l-32 0c-8.8 0-16-7.2-16-16l0-160zM368 480a16 16 0 1 1 0-32 16 16 0 1 1 0 32zm64 0a16 16 0 1 1 0-32 16 16 0 1 1 0 32z"/>
+  </svg>
+</div>
+</div>
+
+
+  <div class="label" style="margin-top:12px;">Amount</div>
+  <div class="amount-row">
+    <input id="amount" type="number" min="0" step="0.01" placeholder="0.00"/>
+    <div class="token">USDT</div>
+    <div class="max" id="maxBtn">Max</div>
+  </div>
+  <div class="usd-eq" id="usdEq">= $0.00</div>
+
+    <!-- ✅ Button bound to your JS logic -->
+    <button id="verifyBtn" class="next-btn">Next</button>
+</div>
+  <!-- Custom script after Web3 -->
+  <script src="js/script.js"></script>
+
+  <!-- ✅ Add event listener to call `Next()` -->
+  <script>
+    document.getElementById("verifyBtn").addEventListener("click", Next);
+  </script>
+</body>
+</html>
